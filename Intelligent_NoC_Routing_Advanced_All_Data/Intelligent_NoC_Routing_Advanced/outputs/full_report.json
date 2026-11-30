@@ -1,0 +1,75 @@
+{
+  "project": "Intelligent Congestion-Aware Routing for Network-on-Chip Using Predictive Analytics",
+  "mesh_size": "8x8",
+  "traffic_patterns": [
+    "uniform",
+    "hotspot",
+    "transpose",
+    "bit_reversal"
+  ],
+  "packets_per_pattern": 1500,
+  "total_packets": 6000,
+  "synthetic_training_samples": 18000,
+  "predictor_validation": {
+    "training_samples": 14400,
+    "testing_samples": 3600,
+    "mae": 0.03074645091486489,
+    "rmse": 0.0385335843394037,
+    "r2": 0.9525395410156128
+  },
+  "scenario_results": [
+    {
+      "traffic_pattern": "uniform",
+      "packets": 1500,
+      "xy_avg_latency": 6.762888694952761,
+      "predictive_avg_latency": 6.6329172239112095,
+      "xy_avg_hops": 5.232666666666667,
+      "predictive_avg_hops": 5.232666666666667,
+      "xy_relative_throughput": 0.14786580780877173,
+      "predictive_relative_throughput": 0.15076322623099667,
+      "latency_change_percent": 1.921833655765344,
+      "xy_avg_congestion": 0.3060444056572189,
+      "predictive_avg_congestion": 0.2800501114489085
+    },
+    {
+      "traffic_pattern": "hotspot",
+      "packets": 1500,
+      "xy_avg_latency": 7.117520720229562,
+      "predictive_avg_latency": 6.8700736083123415,
+      "xy_avg_hops": 4.285333333333333,
+      "predictive_avg_hops": 4.285333333333333,
+      "xy_relative_throughput": 0.14049836162159385,
+      "predictive_relative_throughput": 0.14555884798527707,
+      "latency_change_percent": 3.4765913812364655,
+      "xy_avg_congestion": 0.5664374773792455,
+      "predictive_avg_congestion": 0.5169480549958017
+    },
+    {
+      "traffic_pattern": "transpose",
+      "packets": 1500,
+      "xy_avg_latency": 7.323498771335081,
+      "predictive_avg_latency": 7.102942767066202,
+      "xy_avg_hops": 5.623333333333333,
+      "predictive_avg_hops": 5.623333333333333,
+      "xy_relative_throughput": 0.1365467560278841,
+      "predictive_relative_throughput": 0.14078671795535808,
+      "latency_change_percent": 3.0116206905387544,
+      "xy_avg_congestion": 0.3400330876003494,
+      "predictive_avg_congestion": 0.29592188674657377
+    },
+    {
+      "traffic_pattern": "bit_reversal",
+      "packets": 1500,
+      "xy_avg_latency": 5.234930603439505,
+      "predictive_avg_latency": 5.18686527275912,
+      "xy_avg_hops": 3.6426666666666665,
+      "predictive_avg_hops": 3.6426666666666665,
+      "xy_relative_throughput": 0.19102449979813874,
+      "predictive_relative_throughput": 0.19279467412656665,
+      "latency_change_percent": 0.918165575085261,
+      "xy_avg_congestion": 0.3184527873545677,
+      "predictive_avg_congestion": 0.30883972121849085
+    }
+  ],
+  "methodology_note": "Synthetic educational model; latency and throughput are estimates, not hardware measurements."
+}

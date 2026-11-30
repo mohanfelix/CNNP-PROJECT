@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NoC Simulation Dashboard</title>
+<style>body{font-family:Arial,sans-serif;margin:30px;background:#f5f7fa;color:#202938}h1{color:#17365d}
+.card{background:white;padding:18px;border-radius:10px;margin:16px 0;box-shadow:0 1px 5px #ccd}
+table{border-collapse:collapse;width:100%;background:white}td,th{padding:10px;border:1px solid #d9e0e8;text-align:center}
+img{max-width:100%;background:white;border-radius:8px}section{background:white;padding:18px;margin:18px 0;border-radius:10px}
+.note{background:#fff4d6;padding:14px;border-left:4px solid #d99b00}</style></head><body>
+<h1>Intelligent Congestion-Aware NoC Routing</h1>
+<p>8×8 mesh | Random Forest congestion prediction | Four synthetic traffic patterns</p>
+<div class="card"><h2>Predictor validation</h2><p>MAE: 0.0307 | RMSE: 0.0385 | R²: 0.9525</p>
+<p>Training rows: 14,400 | Test rows: 3,600</p></div>
+<div class="card"><h2>Scenario comparison</h2><table><tr><th>Traffic</th><th>Packets</th><th>XY latency</th><th>Predictive latency</th><th>Latency change</th><th>Predictive relative throughput</th></tr><tr><td>uniform</td><td>1,500</td><td>6.763</td><td>6.633</td><td>1.92%</td><td>0.1508</td></tr><tr><td>hotspot</td><td>1,500</td><td>7.118</td><td>6.870</td><td>3.48%</td><td>0.1456</td></tr><tr><td>transpose</td><td>1,500</td><td>7.323</td><td>7.103</td><td>3.01%</td><td>0.1408</td></tr><tr><td>bit_reversal</td><td>1,500</td><td>5.235</td><td>5.187</td><td>0.92%</td><td>0.1928</td></tr></table></div>
+<section><h2>01 latency by pattern</h2><img src="01_latency_by_pattern.png"></section><section><h2>02 throughput by pattern</h2><img src="02_throughput_by_pattern.png"></section><section><h2>03 hop count by pattern</h2><img src="03_hop_count_by_pattern.png"></section><section><h2>04 packet latency samples</h2><img src="04_packet_latency_samples.png"></section><section><h2>05 congestion heatmaps all patterns</h2><img src="05_congestion_heatmaps_all_patterns.png"></section><section><h2>06 mesh route visualization</h2><img src="06_mesh_route_visualization.png"></section><section><h2>07 prediction validation</h2><img src="07_prediction_validation.png"></section><section><h2>08 feature importance</h2><img src="08_feature_importance.png"></section><section><h2>09 latency change percent</h2><img src="09_latency_change_percent.png"></section>
+<div class="note"><b>Research integrity note:</b> This is an educational Python model using synthetic training data and estimated latency. It is not a cycle-accurate NoC simulator, hardware measurement, or exact reproduction of SRCPAR. Treat all values as illustrative simulation outputs.</div>
+</body></html>

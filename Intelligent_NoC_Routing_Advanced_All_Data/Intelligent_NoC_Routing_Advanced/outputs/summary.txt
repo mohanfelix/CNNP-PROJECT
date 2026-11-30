@@ -1,0 +1,60 @@
+ADVANCED NOC SIMULATION SUMMARY
+Educational synthetic model - NOT hardware measurements
+
+Mesh: 8x8
+Traffic patterns: uniform, hotspot, transpose, bit_reversal
+Packets per pattern: 1500
+Total packets: 6000
+Training samples: 18000
+Predictor MAE: 0.0307
+Predictor RMSE: 0.0385
+Predictor R2: 0.9525
+
+[uniform]
+packets: 1500
+xy_avg_latency: 6.7629
+predictive_avg_latency: 6.6329
+xy_avg_hops: 5.2327
+predictive_avg_hops: 5.2327
+xy_relative_throughput: 0.1479
+predictive_relative_throughput: 0.1508
+latency_change_percent: 1.9218
+xy_avg_congestion: 0.3060
+predictive_avg_congestion: 0.2801
+
+[hotspot]
+packets: 1500
+xy_avg_latency: 7.1175
+predictive_avg_latency: 6.8701
+xy_avg_hops: 4.2853
+predictive_avg_hops: 4.2853
+xy_relative_throughput: 0.1405
+predictive_relative_throughput: 0.1456
+latency_change_percent: 3.4766
+xy_avg_congestion: 0.5664
+predictive_avg_congestion: 0.5169
+
+[transpose]
+packets: 1500
+xy_avg_latency: 7.3235
+predictive_avg_latency: 7.1029
+xy_avg_hops: 5.6233
+predictive_avg_hops: 5.6233
+xy_relative_throughput: 0.1365
+predictive_relative_throughput: 0.1408
+latency_change_percent: 3.0116
+xy_avg_congestion: 0.3400
+predictive_avg_congestion: 0.2959
+
+[bit_reversal]
+packets: 1500
+xy_avg_latency: 5.2349
+predictive_avg_latency: 5.1869
+xy_avg_hops: 3.6427
+predictive_avg_hops: 3.6427
+xy_relative_throughput: 0.1910
+predictive_relative_throughput: 0.1928
+latency_change_percent: 0.9182
+xy_avg_congestion: 0.3185
+predictive_avg_congestion: 0.3088
+
